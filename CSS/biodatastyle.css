@@ -1,0 +1,284 @@
+/* Import Google Fonts (Alex Brush) */
+@import url('https://fonts.googleapis.com/css?family=Alex+Brush&display=swap');
+
+* {
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Kekalkan font ikon media sosial supaya tak jadi kotak kosong */
+.fa, .fas, .far, .fal, .fad, .fab {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+}
+
+body {
+    position: relative;
+    margin: 0;
+}
+
+/* Gambar latar belakang penuh skrin dari HTML */
+img.page-bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 2;
+    border: 4px solid #432828;
+    box-shadow: 0 0 15px #5d1815,
+                0 0 30px #a47575,
+                0 0 45px #d3c4b0,
+                0 0 60px rgba(18, 11, 12, 0.9);
+    border-radius: 25px;
+    padding: 40px;
+}
+
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 80px;
+    text-align: center;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+/* Gambar cheetah di belakang tajuk dalam .hero-banner */
+img.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Lapisan warna gelap di atas cheetah supaya tulisan My Biodata jelas */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(100, 25, 25, 0.8), rgba(100, 25, 25, 0.6));
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-banner h1 {
+    position: relative;
+    z-index: 3;
+}
+
+/* Navigation Bar */
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 99999;
+}
+
+img.topnav-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.topnav a {
+    position: relative;
+    z-index: 1;
+    color: #F3EFE6;
+    text-align: center;
+    padding: 16px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.topnav a:hover {
+    background-color: rgba(163, 177, 138, 0.85);
+    color: #432828;
+}
+
+.topnav a.active {
+    background-color: rgba(107, 78, 61, 0.9);
+    color: #FFF8DC;
+}
+
+/* Ruang Gambar Profil Di Atas About Me */
+.biodata-photo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.biodata-photo-frame {
+    width: 400px;
+    height: 400px;
+    padding: 7px;
+    background-color: #3a230b;
+    border: 3px solid #6B4E3D;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(67, 40, 40, 0.18);
+    overflow: hidden;
+}
+
+.biodata-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Ikon Media Sosial Biodata */
+.social-icon-bar {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icon-bar a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background-color: #6B4E3D;
+    color: #F3EFE6;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.social-icon-bar a:hover {
+    transform: scale(1.1);
+    background-color: #432828;
+}
+
+/* Zebra Table Contact & Personal Information */
+.zebra-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.zebra-table th,
+.zebra-table td {
+    border: 1px solid #C8B6A6;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.zebra-table th {
+    background-color: #6B4E3D;
+    color: #FFF8DC;
+    font-weight: 600;
+}
+
+.zebra-table tr:nth-child(even) {
+    background-color: #EFE6DD;
+}
+
+.zebra-table tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+.zebra-table a {
+    color: #432828;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.zebra-table a:hover {
+    text-decoration: underline;
+    color: #6B4E3D;
+}
+
+.hobbies-section {
+    margin-top: 30px;
+}
+
+.hobbies-section h2 {
+    border-bottom: 2px solid #6B4E3D;
+    padding-bottom: 5px;
+    color: #432828;
+}
+
+.hobby-list {
+    list-style-type: square;
+    padding-left: 22px;
+    margin-top: 12px;
+    color: #432828;
+    line-height: 1.7;
+}
+
+.hobby-list li {
+    margin-bottom: 10px;
+}
+
+/* Elak baris sports tertutup navbar bila sampai dari link #hobby-sports */
+#hobby-sports {
+    scroll-margin-top: 90px;
+}
+
+/* Elak ikon Spotify tertutup navbar bila sampai dari link #connect-spotify */
+#connect-spotify {
+    scroll-margin-top: 110px;
+}
+
+/* Footer & Copyright */
+.site-footer {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-top: 40px;
+    padding: 24px 20px;
+    background-color: rgba(45, 27, 24, 0.92);
+    border-top: 3px solid #6B4E3D;
+    color: #FFF8DC;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-main {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.footer-ownership-title {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #F3EFE6;
+}
+
+.footer-ownership-text {
+    margin: 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #EFE4D2;
+}

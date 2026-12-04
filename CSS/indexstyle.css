@@ -1,0 +1,151 @@
+/* Import Google Fonts (Alex Brush) */
+@import url('https://fonts.googleapis.com/css?family=Alex+Brush&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    margin: 0;
+    padding: 100px; /* Ruang luar supaya .main-wrapper tak melekat tepi skrin */
+}
+
+/* Gambar latar belakang penuh skrin dari HTML */
+img.page-bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.main-wrapper {
+    position: relative;
+    max-width: 1000px; /* Supaya bingkai duduk kemas di tengah */
+    margin: 10px auto;    /* Centerkan .main-wrapper kiri dan kanan */
+    border: 4px solid #432828;
+    box-shadow: 0 0 15px #5d1815,
+                0 0 30px #a47575,
+                0 0 45px #d3c4b0,
+                0 0 60px rgba(18, 11, 12, 0.9);
+    border-radius: 25px;
+    padding: 40px;
+}
+
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 80px;
+    text-align: center;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+/* Gambar cheetah di belakang teks dalam .hero-banner */
+img.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Lapisan warna gelap di atas cheetah supaya tulisan jelas */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(100, 25, 25, 0.8), rgba(100, 25, 25, 0.6));
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Pastikan link & tajuk duduk di atas overlay */
+.hero-banner a {
+    position: relative;
+    z-index: 3;
+}
+
+/* GIF bintang kekal diam setempat walaupun di-scroll */
+img.full-screen-overlay {
+    position: fixed;
+    top: 10px;
+    right: 800px;
+    left: auto;
+    bottom: auto;
+    width: 350px;
+    height: auto;
+    pointer-events: none;
+    z-index: 40;
+}
+
+/* Tajuk Portfolio Glowing */
+.aesthetic-title {
+    font-size: 120px;
+    line-height: 1.2;
+    max-width: 100%;
+    margin: 0;
+    font-family: 'Alex Brush', cursive;
+    color: #FFF8DC;
+    font-weight: normal;
+    text-decoration: none;
+    display: inline-block;
+    animation: glowEffect 1.5s ease-in-out infinite alternate;
+    transition: transform 0.2s ease;
+}
+
+.aesthetic-title:hover {
+    transform: scale(1.05);
+}
+
+@keyframes glowEffect {
+    from {
+        text-shadow: 0 0 10px #FFF8DC, 0 0 20px #FFF8DC, 0 0 30px #A3B18A, 0 0 40px #A3B18A;
+    }
+    to {
+        text-shadow: 0 0 20px #FFFFFF, 0 0 30px #D8E2DC, 0 0 40px #D8E2DC, 0 0 50px #D8E2DC;
+    }
+}
+
+/* Footer & Copyright */
+.site-footer {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    margin-top: 40px;
+    padding: 24px 20px;
+    background-color: rgba(45, 27, 24, 0.92);
+    border-top: 3px solid #6B4E3D;
+    color: #FFF8DC;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-main {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.footer-ownership-title {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #F3EFE6;
+}
+
+.footer-ownership-text {
+    margin: 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #EFE4D2;
+}

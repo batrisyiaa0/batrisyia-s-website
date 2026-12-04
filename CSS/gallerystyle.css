@@ -1,0 +1,259 @@
+/* Import Google Fonts (Alex Brush) */
+@import url('https://fonts.googleapis.com/css?family=Alex+Brush&display=swap');
+
+* {
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Kekalkan font ikon media sosial supaya tak jadi kotak kosong */
+.fa, .fas, .far, .fal, .fad, .fab {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+}
+
+body {
+    position: relative;
+    margin: 0;
+}
+
+/* Gambar latar belakang penuh skrin dari HTML */
+img.page-bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 2;
+    border: 4px solid #432828;
+    box-shadow: 0 0 15px #5d1815,
+                0 0 30px #a47575,
+                0 0 45px #d3c4b0,
+                0 0 60px rgba(18, 11, 12, 0.9);
+    border-radius: 25px;
+    padding: 40px;
+}
+
+.hero-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 80px;
+    text-align: center;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+/* Gambar cheetah di belakang tajuk dalam .hero-banner */
+img.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Lapisan warna gelap di atas cheetah supaya tulisan Photo Gallery jelas */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(100, 25, 25, 0.8), rgba(100, 25, 25, 0.6));
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-banner h1 {
+    position: relative;
+    z-index: 3;
+}
+
+/* Navigation Bar Khas Gallery */
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    z-index: 99999;
+}
+
+img.topnav-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.topnav a {
+    position: relative;
+    z-index: 1;
+    color: #F3EFE6;
+    text-align: center;
+    padding: 16px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.topnav a:hover {
+    background-color: rgba(163, 177, 138, 0.85);
+    color: #432828;
+}
+
+.topnav a.active {
+    background-color: rgba(107, 78, 61, 0.9);
+    color: #FFF8DC;
+}
+
+/* Susunan Gambar Polaroid Dalam Gallery */
+.polaroid-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 25px 0 32px 0;
+}
+
+/* Bingkai Polaroid Gallery */
+.polaroid-card {
+    background-color: #FFFDF9;
+    width: 280px;
+    margin: 0;
+    padding: 14px 14px 40px 14px;
+    border: 1px solid #dfd3c3;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(67, 40, 40, 0.25);
+    text-align: center;
+    --shift-x: 0px;
+    --tilt: -1.5deg;
+    transform: translateX(var(--shift-x)) rotate(var(--tilt));
+    transition: transform 0.25s ease;
+}
+
+.polaroid-card:hover {
+    transform: translateX(var(--shift-x)) rotate(0deg) scale(1.02);
+}
+
+.polaroid-card img,
+.polaroid-card video {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.polaroid-caption {
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 12px;
+    margin-bottom: 0;
+    color: #432828;
+}
+
+/* Option Adjust Kiri / Kanan / Tengah */
+.shift-left {
+    --shift-x: -10px;
+    --tilt: -2deg;
+}
+
+.shift-right {
+    --shift-x: 10px;
+    --tilt: 2deg;
+}
+
+.shift-center {
+    --shift-x: 0px;
+    --tilt: -1deg;
+}
+
+/* Baris khas untuk polaroid kiri + audio kanan */
+.side-by-side-row {
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 20px;
+}
+
+/* Kotak audio di sebelah kanan polaroid */
+.audio-side-box {
+    background-color: #FFFDF9;
+    width: 270px;
+    padding: 20px;
+    border: 1px solid #dfd3c3;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(67, 40, 40, 0.2);
+    text-align: center;
+    --shift-x: 0px;
+    transform: translateX(var(--shift-x));
+}
+
+.audio-side-title {
+    margin: 0;
+    font-size: 16px;
+    color: #432828;
+}
+
+.audio-side-sub {
+    margin: 4px 0 12px 0;
+    font-size: 16px;
+    font-style: italic;
+    color: #6B4E3D;
+}
+
+.polaroid-audio {
+    width: 100%;
+    height: 36px;
+    accent-color: #6B4E3D;
+}
+
+/* Footer & Copyright */
+.site-footer {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-top: 40px;
+    padding: 24px 20px;
+    background-color: rgba(45, 27, 24, 0.92);
+    border-top: 3px solid #6B4E3D;
+    color: #FFF8DC;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-main {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.footer-ownership-title {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #F3EFE6;
+}
+
+.footer-ownership-text {
+    margin: 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #EFE4D2;
+}
