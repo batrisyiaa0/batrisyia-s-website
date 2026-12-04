@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Education - Batrisyia's Portfolio</title>
+    <link rel="icon" type="image/png" href="image/bintang.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/educationstyle.css">
+    <!-- Google Fonts: Fredoka -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .back-to-top-btn {
+            position: fixed;
+            right: 28px;
+            bottom: 28px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 4px solid #5b3917;
+            background-color: #f0e6b6;
+            color: #78420f;
+            font-size: 18px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 6px 16px rgba(67, 40, 40, 0.35);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+            transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.25s ease, visibility 0.25s ease;
+            z-index: 9999;
+        }
+
+        .back-to-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top-btn:hover {
+            background-color: #432828;
+            color: #FFF8DC;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body id="top" style="display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 90px 0 40px 0;">
+
+    <!-- Gambar Background Halaman -->
+    <img src="image/kotakkotak.jpg" class="page-bg-img" alt="Background Pattern">
+
+    <!-- Navigation Bar -->
+    <div class="topnav">
+        <img src="image/leather.jpg" class="topnav-bg-img" alt="Leather Navbar">
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="family.html">Family</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="experience.html">Experience</a>
+    </div>
+
+    <!-- Kotak Utama -->
+    <div class="main-wrapper" style="width: 850px; text-align: left;">
+        
+        <div class="hero-banner" style="padding: 30px;">
+            <img src="image/cheetah.jpg" class="hero-bg-img" alt="Cheetah Banner">
+            <div class="hero-overlay"></div>
+            <h1 style="font-family: 'Alex Brush', cursive; font-size: 70px; color: #FFF8DC; margin: 0; text-align: center;">Education Journey</h1>
+        </div>
+
+        <div style="background-color: rgba(255, 255, 255, 0.90); padding: 35px; border-radius: 15px; color: #432828; line-height: 1.6;">
+            
+            <h2 style="border-bottom: 2px solid #6B4E3D; padding-bottom: 5px;">Academic Background</h2>
+
+            <!-- Schools intro -->
+            <ol>
+                <li><strong>Primary School:</strong> SK TAMAN DAMAI JAYA (SKTDJ)</li>
+                <li><strong>Secondary School:</strong> SMK DAMAI JAYA (SMKDJ)</li>
+                <li><strong>Higher Education:</strong> Universiti Teknologi MARA</li>
+            </ol>
+
+            <!-- 1. Primary School -->
+            <div style="margin-top: 20px;">
+                <p style="margin-bottom: 10px;"><strong>1. Primary School:</strong> SK TAMAN DAMAI JAYA (SKTDJ) (2013-2018)</p>
+                
+                <div class="polaroid-row">
+                    <!-- Polaroid Kiri -->
+                    <div class="polaroid-card shift-left">
+                        <img src="image/sktdj.jpg" alt="Front face of SKTDJ">
+                        <p class="polaroid-caption"><strong>Front face of the school</strong></p>
+                    </div>
+
+                    <!-- Polaroid Kanan -->
+                    <div class="polaroid-card shift-right">
+                        <img src="image/sktdjj.jpg" alt="SKTDJ memory">
+                        <p class="polaroid-caption"><strong>sktdj !</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Secondary School -->
+            <div style="margin-top: 25px;">
+                <p style="margin-bottom: 10px;"><strong>2. Secondary School:</strong> SMK DAMAI JAYA (SMKDJ) (2019-2024)</p>
+                
+                <div class="polaroid-row">
+                    <!-- Polaroid Kiri -->
+                    <div class="polaroid-card shift-left">
+                        <img src="image/allium!.jpg" alt="5 Allium">
+                        <p class="polaroid-caption"><strong>5 Allium 🤍</strong></p>
+                    </div>
+
+                    <!-- Polaroid Kanan -->
+                    <div class="polaroid-card shift-right">
+                        <img src="image/kj.jpg" alt="Engineering community">
+                        <p class="polaroid-caption"><strong>Engineering community</strong></p>
+                    </div>
+                
+                    <!-- Polaroid Kiri -->
+                    <div class="polaroid-card shift-left">
+                        <img src="image/eng proj.jpg" alt="Engineering Project">
+                        <p class="polaroid-caption"><strong>Engineering Project</strong></p>
+                    </div>
+
+                    <!-- Polaroid Kanan -->
+                    <div class="polaroid-card shift-right">
+                        <img src="image/lk.jpg" alt="Engineering Drawing Project">
+                        <p class="polaroid-caption"><strong>Engineering Drawing Project</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Higher Education / University -->
+            <div style="margin-top: 25px;">
+                <p style="margin-bottom: 10px;"><strong>3. Higher Education/University:</strong> Universiti Teknologi MARA (2024-present)</p>
+                
+                <div class="polaroid-row">
+                    <!-- Polaroid Kiri -->
+                    <div class="polaroid-card shift-left">
+                        <img src="image/5a.jpg" alt="5A achievement">
+                        <p class="polaroid-caption"><strong>5A !!!</strong></p>
+                    </div>
+
+                    <!-- Polaroid Kanan -->
+                    <div class="polaroid-card shift-right">
+                        <img src="image/kor.jpg" alt="KOR">
+                        <p class="polaroid-caption"><strong>KOR !!!</strong></p>
+                    </div>
+
+                    <!-- Polaroid Kiri (Video) -->
+                    <div class="polaroid-card shift-left">
+                        <video src="image/ark.mp4" controls></video>
+                        <p class="polaroid-caption"><strong>Trip to National Archives of Malaysia !</strong></p>
+                    </div>
+                     
+                    <!-- Polaroid Kanan -->
+                    <div class="polaroid-card shift-right">
+                        <img src="image/ent.jpg" alt="ENT300">
+                        <p class="polaroid-caption"><strong>ENT300</strong></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer & Copyright -->
+    <footer class="site-footer">
+        <p class="footer-main">
+            &copy; 2026 PORTFOLIO BATRISYIA. Created for IMD318 Course Project. | Created &amp; Updated: Nov 2026
+        </p>
+        <p class="footer-ownership-title"><strong>Statement of Ownership:</strong></p>
+        <p class="footer-ownership-text">
+            This personal portfolio was created by Batrisyia for academic purposes.
+        </p>
+    </footer>
+
+    <!-- Anchor Link Back To Top -->
+    <a href="#top" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top" title="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const btn = document.getElementById("backToTopBtn");
+        if (!btn) return;
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 250) {
+                btn.classList.add("show");
+            } else {
+                btn.classList.remove("show");
+            }
+        });
+    });
+    </script>
+
+</body>
+</html>
